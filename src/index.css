@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+}
+
+@keyframes navdrop {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-navdrop {
+  animation: navdrop 180ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-navdrop {
+    animation: none;
+  }
+}

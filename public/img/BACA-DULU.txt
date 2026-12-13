@@ -1,0 +1,18 @@
+﻿TARUH / GANTI FOTO DI FOLDER INI (public/img)
+
+Nama file yang dipakai web:
+- hero.jpg         -> Foto utama (hero) / foto bersama kegiatan
+- cerita-baru.jpeg -> Foto bagian cerita (membersihkan bangku jemaat)
+- cerita.jpg       -> Foto lama cerita (mengebut debu bangku di lantai atas), sekarang tampil di Dokumentasi
+- galeri-1.jpg     -> Foto bersama sebelum mulai (6 orang di depan altar), dipakai di Proses Tahap 1
+- galeri-2.jpg  -> Bersama pengurus gereja (memegang kotak bingkisan)
+- tahap-2.jpeg  -> Ruang ibadah (tampil di Dokumentasi "Ruang ibadah")
+- galeri-3.jpg  -> Foto ruang ibadah (cadangan)
+- galeri-4.jpg  -> Mengepel lantai (area depan ruang ibadah)
+- galeri-5.jpg  -> Membersihkan bangku jemaat (alat bertangkai panjang)
+- galeri-6.jpg  -> Merapikan bagian bangku (membersihkan bagian kayu bangku)
+
+Catatan:
+- Nama file harus sama persis.
+- Kalau fotomu .png/.jpeg, ganti juga nama filenya di src/App.jsx (bagian CONFIG).
+- Kalau foto belum ada, web akan menampilkan kotak placeholder.
